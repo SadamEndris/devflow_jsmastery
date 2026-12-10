@@ -53,5 +53,12 @@
     "titleBar.inactiveBackground": "#7ce4b599",
     "titleBar.inactiveForeground": "#15202b99"
   },
-  "peacock.color": "#7ce4b5"
+  "peacock.color": "#7ce4b5",
+  "files.exclude": {
+    "**/.vscode": true,
+    "**/.git": true,
+    "**/.next": true,
+    "**/node_modules": true,
+    "**/next-env.d.ts": true
+  }
 }
